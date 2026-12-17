@@ -1,0 +1,12 @@
+{
+  "validCheckout": {
+    "firstName": "Alex",
+    "lastName": "Tester",
+    "postalCode": "12345"
+  },
+  "invalidCheckout": {
+    "firstName": "@@@",
+    "lastName": "***",
+    "postalCode": "..."
+  }
+}
