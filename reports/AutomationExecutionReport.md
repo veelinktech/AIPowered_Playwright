@@ -16,8 +16,7 @@
 - Skipped: 0
 - Flaky: 0
 - Healing attempts: 0 automation fixes; 1 diagnostic analysis
-- Initial execution duration: 25.5 seconds
-- Regression duration: 8.9 seconds
+- Execution duration: 21.6 seconds
 - Final status: Not fully passing; SCRUM-101 AC5 mismatch/defect is unresolved
 
 ## Final retest results
@@ -30,10 +29,11 @@
 
 ## Defects identified
 - Special-character checkout values were accepted and no `[data-test="error"]` validation appeared, conflicting with SCRUM-101 AC5. This should be confirmed with the application owner before changing the test or application.
+- Live validation confirmed that the application navigates from checkout information to Checkout: Overview for special-character values.
 
 ## Known issues
 - Cart AC1 aggregate total: the SauceDemo cart implementation did not expose a clear aggregate cart total in the verified live flow.
-- The project directory is not a Git repository and has no configured remote, so GitHub integration cannot be completed without repository initialization/connection.
+- The project is connected to `origin/main` at `https://github.com/veelinktech/AIPowered_Playwright.git`; no changes were committed or pushed because the SCRUM-101 suite still has an unresolved AC5 failure.
 - Playwright's downloaded Chromium was blocked by Windows application-control policy; execution used the installed Edge Chromium channel successfully.
 
 ## Automation coverage
